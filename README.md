@@ -27,3 +27,6 @@ Copy the relevant template, adapt it to actual roles and systems, validate with 
 
 ## Featured portfolio design
 [Operational communication and escalation](communication-and-escalation.md) adapts a personal Notion communication framework. The onboarding and documentation templates are supplemental examples.
+
+## Additional authored portfolio framework
+[procurement compliance checklist](procurement-compliance-checklist.md) is an anonymized reconstruction of a user-authored, AI-assisted controlled-pilot design.
