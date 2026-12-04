@@ -24,3 +24,6 @@ flowchart LR
 
 ## Adoption
 Copy the relevant template, adapt it to actual roles and systems, validate with operators, and obtain process-owner approval. Track revisions and outcomes. These original AI-assisted portfolio examples by Carlo Chica are illustrative drafts, not approved client policies.
+
+## Featured portfolio design
+[Operational communication and escalation](communication-and-escalation.md) adapts a personal Notion communication framework. The onboarding and documentation templates are supplemental examples.
